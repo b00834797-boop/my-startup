@@ -1,0 +1,27 @@
+.banner {
+  background-image:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url(../../images/background.png);
+  background-size: cover;
+  background-position: center;
+  padding: 150px 0px;
+}
+
+.banner h1 {
+  color: white;
+  font-size: 50px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.banner h2 {
+  color: white;
+  font-size: 30px;
+  font-weight: lighter;
+  opacity: 0.9;
+}
+
+.logo {
+  width: 80px;
+  margin-bottom: 20px;
+}
